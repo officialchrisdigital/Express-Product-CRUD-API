@@ -1,0 +1,14 @@
+{
+  "name": "product-crud-api",
+  "version": "1.0.0",
+  "description": "Express.js Product CRUD API with in-memory storage",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
