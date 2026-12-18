@@ -45,3 +45,19 @@ Base path: `/api/products`
 | `GET` | `/api/products/:id` | Get a product by ID |
 | `PUT` | `/api/products/:id` | Update a product by ID |
 | `DELETE` | `/api/products/:id` | Delete a product by ID |
+
+## Example Request (`POST /api/products`)
+
+```json
+{
+  "name": "Wireless Mouse",
+  "description": "Ergonomic wireless mouse",
+  "price": 29.99,
+  "category": "Electronics",
+  "brand": "LogiTech",
+  "sku": "WM-100",
+  "stock": 15,
+  "inStock": true,
+  "rating": 4.5
+}
+```
